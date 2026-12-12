@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.3](https://github.com/koki-develop/mmcp/compare/v0.6.2...v0.6.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency zod to v4.6.7 ([#53](https://github.com/koki-develop/mmcp/issues/53)) ([8a16928](https://github.com/koki-develop/mmcp/commit/8a169287cc5d341f9dba6f3c7c2458ee52eabe4d))
+
 ## [0.6.2](https://github.com/koki-develop/mmcp/compare/v0.6.1...v0.6.2) (2025-11-27)
 
 
